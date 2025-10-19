@@ -1,0 +1,18 @@
+{
+  "name": "testsplayw",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {"tests": "npx playwright test",
+  "test-specific": "npx playwright test --grep playwrightIntro.spec.js",
+  "test-tags": "npx playwright test --grep @Google",
+  "report": "npx playwright show-report"},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^24.3.0"
+  }
+}
